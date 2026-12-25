@@ -132,7 +132,7 @@ def page(path, title, desc, body, crumbs, data=None, extra=None):
     attrs.setdefault("default-wa", WA)
     attrs["coupon"] = COUPON
     at = "".join(' data-%s="%s"' % (k, E(v)) for k, v in attrs.items())
-    write(path + "index.html", f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    write(path + "index.html", f"""<!doctype html><html lang="en"><head><meta name="google-site-verification" content="bNEd929pKWnv3eiyLRpK56n4W0SSEIggL_geAzB2jk4" /><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title>
 <meta name="description" content="{E(desc)}"><meta name="robots" content="index,follow">
 <link rel="canonical" href="{E(canon)}"><meta property="og:type" content="website">
